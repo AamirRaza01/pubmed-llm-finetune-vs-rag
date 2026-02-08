@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Answer the biomedical question using the given context.",
+    "input": "What is the role of TP53 in cancer?",
+    "output": "TP53 is a tumor suppressor gene that regulates the cell cycle and apoptosis, and its mutations are linked to many cancers."
+  }
+]

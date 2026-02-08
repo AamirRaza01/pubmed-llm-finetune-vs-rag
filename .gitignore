@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+myvenv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+*.index
+*.pkl
+
+# OS
+Thumbs.db
+.DS_Store
