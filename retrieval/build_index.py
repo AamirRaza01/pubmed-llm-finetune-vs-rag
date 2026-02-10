@@ -5,7 +5,7 @@ import pickle
 from sentence_transformers import SentenceTransformer
 
 # Load PubMed data
-df = pd.read_csv("data/pubmed_sample.csv")
+df = pd.read_csv("data/pubmed_real.csv")
 
 documents = [
     f"{row['title']}. {row['abstract']}"

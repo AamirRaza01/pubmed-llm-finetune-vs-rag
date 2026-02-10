@@ -10,6 +10,9 @@ __pycache__/
 # Generated files
 *.index
 *.pkl
+data/pubmed_real.csv
+data/pubmed_sample.csv
+
 
 # OS
 Thumbs.db

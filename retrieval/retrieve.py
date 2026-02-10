@@ -16,6 +16,6 @@ def retrieve_context(query, top_k=2):
     return [documents[i] for i in indices[0]]
 
 if __name__ == "__main__":
-    query = "What is the role of TP53 in cancer?"
+    query = "What genes are involved in cancer progression?"
     context = retrieve_context(query)
     print("\n".join(context))
